@@ -1,0 +1,17 @@
+ربط الحجوزات بجدول قوقل (مرة واحدة، ويفضل من كمبيوتر)
+
+1. افتحي sheets.google.com وديري جدول جديد.
+2. من Extensions ثم Apps Script امسحي المكتوب والصقي هذا:
+
+function doGet(){
+  const ss=SpreadsheetApp.getActive(), tz=ss.getSpreadsheetTimeZone();
+  const days=ss.getSheets()[0].getRange("A:A").getValues().flat()
+    .filter(x=>x instanceof Date).map(d=>Utilities.formatDate(d,tz,"yyyy-MM-dd"));
+  return ContentService.createTextOutput(JSON.stringify(days)).setMimeType(ContentService.MimeType.JSON);
+}
+
+3. Deploy > New deployment > Web app
+   Execute as: Me  |  Who has access: Anyone
+4. انسخي الرابط وحطيه في index.html بين علامتي SHEET_URL="".
+5. بعد ما توصلك دفعة العربون، اكتبي تاريخ الحجز في العمود A. الموقع يبينه محجوز.
+   لو انلغى الحجز امسحي التاريخ.

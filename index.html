@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bs Make Appetizers | مقبلات ووجبات في سرت</title>
+<meta name="description" content="اطلب مقبلات ووجبات ومعجنات من Bs Make Appetizers في سرت. توصيل أو استلام، وحجز مسبق.">
+<meta name="theme-color" content="#100e0c">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--g:#f0b545;--gg:linear-gradient(135deg,#f9d98a,#e29a2c);--c:#1b1712;--l:#33291b;--m:#b9ab90}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 500px at 50% -100px,#3a2a0f55,transparent),#0f0d0b;color:#fbf1dc;font-family:Cairo,Tahoma,sans-serif}
+main{max-width:640px;margin:auto;padding:0 14px 130px}
+.hero{text-align:center;padding:14px 0 6px}
+.hero img{width:100%;border-radius:18px;border:1px solid var(--l);box-shadow:0 10px 40px #e29a2c22}
+h1{font-size:1.65rem;font-weight:900;margin:18px 0 6px;background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--m);margin:0 0 14px}
+.btn{display:inline-block;padding:11px 22px;margin:4px;border-radius:30px;font-weight:800;text-decoration:none;background:var(--gg);color:#1a1205;box-shadow:0 6px 18px #e29a2c40;transition:.2s}
+.btn.o{background:none;color:var(--g);border:1px solid var(--g);box-shadow:none}
+.btn:active,button:active{transform:scale(.96)}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.feat div{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:10px 4px;text-align:center;font-size:1.4rem}
+.feat b{display:block;font-size:.8rem;color:var(--m);font-weight:600}
+#info,#cart,#dep,.card{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:12px;margin-top:14px}
+#info p{margin:4px 0}#info b{color:var(--g)}
+#dep{border:2px solid var(--g);text-align:center;font-weight:800}
+#cart div{padding:6px 0;border-bottom:1px dashed var(--l)}
+#q{width:100%;font:inherit;padding:12px 16px;border-radius:30px;border:1px solid var(--l);background:var(--c);color:inherit;margin-top:10px}
+#nav{position:sticky;top:0;z-index:5;background:#0f0d0bee;backdrop-filter:blur(8px);display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+#nav a{white-space:nowrap;border:1px solid var(--l);color:var(--m);border-radius:30px;padding:5px 14px;text-decoration:none;font-size:.9rem;transition:.2s}
+#nav a.on{background:var(--gg);color:#1a1205;border-color:transparent;font-weight:800}
+h2{display:flex;align-items:center;gap:10px;font-size:1.2rem;margin:26px 0 6px;scroll-margin-top:62px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--g),transparent)}
+.i{display:flex;align-items:center;gap:10px;padding:12px;margin:8px 0;background:var(--c);border:1px solid var(--l);border-radius:14px;transition:.2s}
+.i.has{border-color:var(--g);box-shadow:0 0 0 1px #f0b54555}
+.i span{flex:1;font-weight:600}.i small{display:block;color:var(--g);font-weight:800}.i small i{color:var(--m);font-style:normal;font-weight:400}
+.i b{min-width:24px;text-align:center;font-size:1.05rem}
+button{font:inherit;cursor:pointer;border:1px solid var(--g);background:none;color:var(--g);border-radius:50%;width:38px;height:38px;font-size:1.2rem;transition:.15s}
+button:first-of-type{background:var(--gg);color:#1a1205;border-color:transparent}
+h3{margin:0 0 4px}
+label{display:block;margin-top:12px;font-weight:600}
+input,select,textarea{width:100%;font:inherit;padding:11px;margin-top:4px;background:#13100c;color:inherit;border:1px solid var(--l);border-radius:12px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--g)}
+.chips button{width:auto;height:auto;border-radius:20px;padding:4px 14px;font-size:.9rem;margin:6px 6px 0 0;background:none;color:var(--g);border:1px solid var(--g)}
+.go{display:block;width:100%;height:auto;border-radius:30px;padding:14px;margin-top:16px;background:var(--gg);color:#1a1205;font-weight:900;font-size:1.05rem;text-align:center;text-decoration:none;border:0}
+#done{border-color:var(--g)}#done ol{padding-inline-start:20px;color:var(--m)}#done h3{color:var(--g)}
+#bar{position:fixed;bottom:0;left:0;right:0;background:#1b1712f2;backdrop-filter:blur(10px);border-top:1px solid var(--g);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;gap:8px;z-index:9}
+#bar span{font-size:.9rem}#bar a{padding:8px 16px;border-radius:30px;background:var(--gg);color:#1a1205;font-weight:800;text-decoration:none;white-space:nowrap}
+#cnt{display:inline-block;min-width:22px;background:var(--g);color:#1a1205;border-radius:11px;text-align:center;font-weight:900;margin-inline-end:6px}
+footer{text-align:center;margin-top:34px;color:var(--m)}footer a{color:var(--g);margin:0 8px}
+.rv{opacity:0;transform:translateY(14px);transition:.5s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+.hero .logo{width:100%;max-width:420px;margin-top:12px}
+.ph{width:72px;height:72px;border-radius:14px;object-fit:cover;cursor:zoom-in;flex:none}
+#nav a{display:flex;flex-direction:column;align-items:center;gap:4px;border-radius:16px;padding:6px 10px}
+#nav img{width:52px;height:52px;border-radius:50%}
+#zoom{border:1px solid var(--g);border-radius:18px;padding:0;background:var(--c);width:min(92vw,460px)}#zoom img{display:block;width:100%}#zoom::backdrop{background:#000c}
+#cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px;text-align:center}
+#cal button{width:auto;height:40px;border-radius:10px;font-size:.9rem;padding:0;background:none;color:inherit;border:1px solid var(--l)}
+#cal button.bk{background:#7d2a22;text-decoration:line-through}#cal button.sel{background:var(--gg);color:#1a1205;font-weight:900}#cal button:disabled{opacity:.45;cursor:default}
+.mh{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<img class="logo" src="images/logo.jpg" alt="شعار Bs Make">
+<h1>مقبلات ووجبات لكل مناسبة</h1>
+<p>اختار طلبك، احجز موعدك، ونوصلولك أو تعدي تاخذه في سرت</p>
+<a class="btn" href="#menu">شوف المنيو</a><a class="btn o" href="#order">احجز الآن</a>
+</header>
+<div class="feat"><div>🚚<b>توصيل متوفر</b></div><div>🗓️<b>حجز مسبق</b></div><div>💳<b>كاش أو تحويل</b></div></div>
+<div id="info"></div>
+<input id="q" type="search" placeholder="🔍 ابحث عن صنف...">
+<nav id="nav"></nav>
+<div id="menu"></div>
+<h2 id="order">🛒 أكمل الحجز</h2>
+<div id="cart" hidden></div>
+<div class="card">
+<label>الاسم<input id="name" autocomplete="name"></label>
+<label>رقم التلفون<input id="tel" type="tel" autocomplete="tel"></label>
+<label>الاستلام<select id="way"><option>توصيل</option><option>استلام شخصي</option></select></label>
+<label id="adl">العنوان (الحي وأقرب معلم)<input id="adr"></label>
+<div class="mh"><button id="prev" aria-label="الشهر السابق">›</button><b id="month"></b><button id="next" aria-label="الشهر الجاي">‹</button></div>
+<div id="cal"></div>
+<label>اليوم<input id="date" type="date"></label>
+<p id="avail" role="status"></p>
+<div class="chips"><button id="d0">اليوم</button><button id="d1">بكرة</button></div>
+<label>الوقت<input id="time" type="time"></label>
+<label>الدفع<select id="pay"><option>كاش</option><option>تحويل مصرفي</option></select></label>
+<label>ملاحظات<textarea id="note" rows="2"></textarea></label>
+</div>
+<div id="dep"></div>
+<p style="color:var(--m);font-size:.9rem">الحد الأدنى للطلب 10 من كل صنف، والبوق 50 قطعة، وخبزة الشاورما 30 قطعة، والعبوات الكبيرة تبدأ من واحدة. الحجز ما يتأكدش إلا بعد دفع العربون (نص قيمة الطلب). قيمة التوصيل مش محسوبة في الإجمالي.</p>
+<button class="go" id="send">أرسل الطلب على واتساب</button>
+<p id="msg" style="color:var(--g)"></p>
+<div id="done" class="card" hidden></div>
+<footer>تابعونا<br><a href="https://www.facebook.com/smakeappetizers" target="_blank" rel="noopener">فيسبوك</a><a id="wl" target="_blank" rel="noopener">واتساب</a></footer>
+</main>
+<dialog id="zoom" onclick="this.close()"><img alt=""></dialog>
+<div id="bar"><span><b id="cnt">0</b><span id="sum"></span></span><a href="#order">أكمل الحجز</a></div>
+<script>
+const WHATSAPP="218913166106";
+// الحجوزات: حطي هنا رابط سكربت جدول قوقل (شوفي ملف الحجوزات.txt)
+const SHEET_URL="";
+// أو اكتبي الأيام المحجوزة يدوياً بالشكل هذا: "2027-01-15","2027-01-20"
+const BOOKED=[];
+const ARBOUN=0.5;
+const MINQ=10;
+// معلومات تظهر للزباين: اكتبي النص بين العلامتين، واللي يبقى فاضي ما يظهرش
+const INFO={hours:"",area:"",address:"",lead:""};
+const L={hours:"🕒 ساعات العمل",area:"📍 مناطق التوصيل",address:"🏠 الاستلام الشخصي",lead:"⏱️ وقت التجهيز"};
+const M=[
+["🍚","الوجبات (الصحن)","رز مبوخ:25|كسكسي:20|رشدة:20|رز بلاو بالكبدة:25|عصبان (القطعة):5"],
+["🥟","المقبلات","لفائف الفلفل باللحم المفروم:6|كرات اللحم:7|الجزيرة:9|رول الدجاج:7|شيش مشوي:8|أصابع الدجاج:8|كفتة دجاج:8|قوارب اللحم:7|قوارب الدجاج:6|ميني تارت:7|رولات التورتيلا:7|سويسرول لحم:9|أنواع شاورما (صحن):8|طاجين لافشكري:9|بطاطا مبطنة:7"],
+["🥐","المعجنات والبوريك","بيتزا:2|كروسان:4|خبيزة:3|صفيحة:4|بوريك جبنة:4|بوريك مفروم:5"],
+["🌯","الشاورما والبرقر","شاورما دجاج:7|شاورما كبدة:12|برقر لحم:13|برقر دجاج:12"],
+["🧃","العصائر الطبيعية (لتر)","عصير مانجا:25|عصير فراولة:20|عصير جوافة:20"],
+["🌙","مفرزنات رمضان","البوق الفارغ (القطعة):0.8:50|خبزة شاورما (القطعة):0.7:30|خبيزة ماكينة (50 قطعة):30:1|خبيزة كسكاس (50 قطعة):40:1|بوريك الجبنة المفرزن (القطعة):4|أصابع الكفتة:5|أسياخ دجاج:7|أسياخ لحم:8"]
+];
+const $=id=>document.getElementById(id),items=[],rd=x=>Math.round(x*100)/100;
+$("wl").href="https://wa.me/"+WHATSAPP;
+function total(){
+  const t=rd(items.reduce((s,i)=>s+i.p*i.q,0)),dep=Math.ceil(t*ARBOUN),c=items.filter(i=>i.q);
+  $("sum").textContent="الإجمالي: "+t+" د · العربون: "+dep+" د";
+  $("dep").textContent="الإجمالي: "+t+" د  —  العربون المطلوب (النص): "+dep+" د";
+  $("cnt").textContent=c.length;
+  $("cart").innerHTML="";
+  c.forEach(i=>{const d=document.createElement("div");d.textContent=i.n+" × "+i.q+" = "+rd(i.p*i.q)+" د";$("cart").append(d)});
+  $("cart").hidden=!c.length;
+  return t;
+}
+const ks=Object.keys(INFO).filter(k=>INFO[k]);
+if(ks.length){ks.forEach(k=>{const p=document.createElement("p"),b=document.createElement("b");b.textContent=L[k]+": ";p.append(b,INFO[k]);$("info").append(p)})}else{$("info").hidden=true}
+M.forEach(([ic,title,list],k)=>{
+  const sec=document.createElement("section"),h=document.createElement("h2");
+  sec.id="s"+k;sec.className="rv";h.textContent=ic+" "+title;sec.append(h);
+  for(const s of list.split("|")){
+    const [n,p,mn]=s.split(":"),it={n,p:+p,q:0,min:+mn||MINQ},row=document.createElement("div");
+    row.className="i";row.dataset.n=n;
+    row.innerHTML="<img class='ph' alt='' loading='lazy'><span>"+n+"<small>"+p+" د"+(it.min>1?" <i>· الحد الأدنى "+it.min+"</i>":"")+"</small></span><button aria-label='زيد'>+</button><b>0</b><button aria-label='نقّص'>−</button>";
+    const ph=row.querySelector(".ph");ph.alt=n;
+    ph.onerror=()=>{ph.onerror=()=>{ph.onerror=null;ph.src="images/c"+k+".svg"};ph.src="images/"+encodeURIComponent(n)+".svg"};
+    ph.src="images/"+encodeURIComponent(n)+".jpg";
+    ph.onclick=()=>{const z=$("zoom");z.firstChild.src=ph.src;z.showModal()};
+    const [plus,minus]=row.querySelectorAll("button");
+    const set=d=>{it.q=d>0?(it.q?it.q+1:it.min):(it.q-1<it.min?0:it.q-1);row.querySelector("b").textContent=it.q;row.classList.toggle("has",it.q>0);total()};
+    plus.onclick=()=>set(1);minus.onclick=()=>set(-1);
+    items.push(it);sec.append(row);
+  }
+  $("menu").append(sec);
+  const a=document.createElement("a");a.href="#s"+k;a.innerHTML="<img src='images/c"+k+".svg' alt=''>"+title.replace(/ \(.*\)/,"");$("nav").append(a);
+});
+const links=[...$("nav").children],secs=[...document.querySelectorAll("#menu section")];
+if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");links.forEach((a,i)=>a.classList.toggle("on",secs[i]===e.target))}}),{rootMargin:"-30% 0px -60% 0px"});
+  secs.forEach(s=>io.observe(s));
+  const io2=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")));
+  secs.forEach(s=>io2.observe(s));
+}else{secs.forEach(s=>s.classList.add("in"))}
+$("q").oninput=()=>{
+  const q=$("q").value.trim();
+  secs.forEach(sec=>{let n=0;sec.querySelectorAll(".i").forEach(r=>{const show=!q||r.dataset.n.includes(q);r.hidden=!show;if(show)n++});sec.hidden=!n});
+};
+const F=["name","tel","adr"];
+try{F.forEach(k=>{const v=localStorage.getItem("bs_"+k);if(v)$(k).value=v})}catch(e){}
+total();
+const now=new Date(),iso=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$("date").min=iso(now);
+const booked=new Set(BOOKED);let known=BOOKED.length>0,view=new Date(now.getFullYear(),now.getMonth(),1);
+function cal(){
+  const y=view.getFullYear(),m=view.getMonth(),c=$("cal"),sel=$("date").value;
+  $("month").textContent=(m+1)+" / "+y;
+  c.innerHTML=["ح","ن","ث","ر","خ","ج","س"].map(d=>"<b>"+d+"</b>").join("")+"<span></span>".repeat(view.getDay());
+  for(let d=1;d<=new Date(y,m+1,0).getDate();d++){
+    const k=iso(new Date(y,m,d)),b=document.createElement("button");
+    b.textContent=d;b.disabled=k<iso(now)||booked.has(k);
+    if(booked.has(k)){b.className="bk";b.setAttribute("aria-label",d+" محجوز")}else if(k===sel)b.className="sel";
+    b.onclick=()=>pick(k);c.append(b);
+  }
+  $("avail").textContent=!sel?"":booked.has(sel)?"❌ التاريخ هذا محجوز، اختاري يوم ثاني":known?"✅ التاريخ هذا متاح، ويتأكد بعد العربون":"نأكدولك توفر التاريخ على واتساب";
+}
+function pick(k){$("date").value=k;if(k)view=new Date(+k.slice(0,4),+k.slice(5,7)-1,1);cal()}
+$("prev").onclick=()=>{view.setMonth(view.getMonth()-1);cal()};
+$("next").onclick=()=>{view.setMonth(view.getMonth()+1);cal()};
+$("date").onchange=()=>pick($("date").value);
+$("d0").onclick=()=>pick(iso(now));
+$("d1").onclick=()=>pick(iso(new Date(+now+864e5)));
+function load(){return SHEET_URL?fetch(SHEET_URL).then(r=>r.json()).then(a=>{booked.clear();[...BOOKED,...a].forEach(d=>booked.add(d));known=true;cal()}).catch(()=>{known=false;cal()}):Promise.resolve()}
+cal();load();
+$("way").onchange=()=>$("adl").hidden=$("way").value!=="توصيل";
+$("send").onclick=()=>{
+  const v=id=>$(id).value.trim(),dl=v("way")==="توصيل",t=total();
+  if(!t||!v("name")||!v("tel")||(dl&&!v("adr"))||!v("date")||v("date")<$("date").min||!v("time")){
+    $("msg").textContent="اختار الأصناف وعبي كل البيانات بيوم من اليوم وطالع";return;
+  }
+  if(booked.has(v("date"))){$("msg").textContent="التاريخ هذا محجوز، اختاري يوم ثاني";return}
+  $("msg").textContent="";
+  const no=Math.floor(1000+Math.random()*9000),dep=Math.ceil(t*ARBOUN);
+  const txt=["طلب جديد #"+no+" - Bs Make Appetizers",...items.filter(i=>i.q).map(i=>i.n+" × "+i.q+" = "+rd(i.p*i.q)+" د"),"الإجمالي: "+t+" د","العربون (النص): "+dep+" د","الاسم: "+v("name"),"التلفون: "+v("tel"),v("way")+(dl?": "+v("adr"):""),"الموعد: "+v("date")+" "+v("time"),"الدفع: "+v("pay"),"ملاحظات: "+v("note")].join("\n");
+  try{F.forEach(k=>localStorage.setItem("bs_"+k,v(k)))}catch(e){}
+  const url="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(txt),d=$("done");
+  d.hidden=false;d.innerHTML="";
+  const h=document.createElement("h3");h.textContent="✅ رقم طلبك #"+no;
+  const ol=document.createElement("ol");
+  ["دوس الزر تحت، وابعت الرسالة في واتساب (الطلب مكتوب فيها).","ادفع العربون "+dep+" د، ونبعتولك بيانات الحساب.","نأكدلك الحجز ونجهزلك الطلب في موعده."].forEach(x=>{const li=document.createElement("li");li.textContent=x;ol.append(li)});
+  const a=document.createElement("a");a.className="go";a.target="_blank";a.rel="noopener";a.href=url;a.textContent="أرسل على واتساب";
+  d.append(h,ol,a);d.scrollIntoView({behavior:"smooth",block:"center"});
+  window.open(url,"_blank");
+};
+</script>
+</body>
+</html>
